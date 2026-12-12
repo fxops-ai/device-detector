@@ -8380,7 +8380,7 @@
   user_agent: meta-externalfetcher/1.1 (+https://developers.facebook.com/docs/sharing/webmasters/crawler)
   bot:
     name: Meta-ExternalFetcher
-    category: Social Media Agent
+    category: AI Assistant
     url: https://developers.facebook.com/docs/sharing/webmasters/web-crawlers
     producer:
       name: Meta Platforms, Inc.
@@ -8389,7 +8389,7 @@
   user_agent: meta-externalfetcher/1.1
   bot:
     name: Meta-ExternalFetcher
-    category: Social Media Agent
+    category: AI Assistant
     url: https://developers.facebook.com/docs/sharing/webmasters/web-crawlers
     producer:
       name: Meta Platforms, Inc.

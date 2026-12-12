@@ -681,7 +681,7 @@
 
 - regex: 'meta-externalfetcher'
   name: 'Meta-ExternalFetcher'
-  category: 'Social Media Agent'
+  category: 'AI Assistant'
   url: 'https://developers.facebook.com/docs/sharing/webmasters/web-crawlers'
   producer:
     name: 'Meta Platforms, Inc.'
